@@ -6,7 +6,7 @@ An unofficial fan mod that adds a 13th town to Heroes of Might and Magic III: Ho
 
 **Website with download and help: https://alexpietrow.github.io/Rise-of-the-Forgotten/**
 
-This is a **beta** (version 0.31). Expect bugs, and please report them on [Discord](https://discord.gg/v3eUazBkd).
+This is a **beta** (version 0.32). Expect bugs, and please report them on [Discord](https://discord.gg/v3eUazBkd).
 
 ## What you need
 
@@ -18,7 +18,7 @@ Other versions and languages do not work yet. The installer checks this and tell
 
 ## Install
 
-1. Download `RotF_0.31_installer.exe` and start it. Windows may warn about an unknown publisher, because the installer is not signed. Click **More info**, then **Run anyway**.
+1. Download `RotF_0.32_installer.exe` and start it. Windows may warn about an unknown publisher, because the installer is not signed. Click **More info**, then **Run anyway**.
 2. Check the Heroes 3 folder (the one with `HotA.dll` in it) and click **Install**.
 3. Start `HD_Launcher.exe`, choose **RotF HD.exe** in the list (the straw doll) and press **Play**.
 
@@ -43,7 +43,7 @@ Start a new game and choose Gród as your town. On random maps Gród can also be
 Some things to try:
 
 - **Marzanna's Pyre** (in the town and on the map) gives your hero more movement for the rest of the week. It also sells the Marzanna Doll for 1000 gold. She stands in the Ammo Cart's place and slows all enemies by 1.
-- **Bald Mountain** and the **Drowned Mill** are creature banks near Gród towns, where the fight starts with you in the middle.
+- **Bald Mountain** and the **Drowned Mill** are creature banks near Gród towns, where the guards stand in the middle and your army around them.
 - **Ten new artifacts**, for example Raskovnik, which opens the gate in a siege.
 
 ## Remove
@@ -52,10 +52,14 @@ Start the installer again and click **Remove RotF**. Horn of the Abyss stays as 
 
 ## Known issues
 
-- Online play has not been tested.
+- RotF works in the online lobby if everyone in the game has the same version. Never play rated games with RotF: the [lobby rules](https://sites.google.com/view/hota-lobby-en/rules_gaming) do not allow software that changes the game, and you could be banned.
 - The installer was tested in Wine, not yet on many Windows PCs.
 - If the game crashes, please send `grod_log.txt` and `HD_CRASH_LOG.txt` from your Heroes 3 folder.
 
 ## Credits
 
-Made by Alex Pietrow. Not made or endorsed by the HotA Crew, the author of HD Mod, or Ubisoft. The download contains no HotA data file and no game exe; the installer builds what it needs from your own copy.
+Made by Alex Pietrow. Not made or endorsed by the HotA Crew, the author of HD Mod, or Ubisoft.
+
+Most of the code and the town music were made with the help of Claude. The 3D models were made with Meshy, and the art with Gemini and ChatGPT. The instruments in the music come from the free GeneralUser GS SoundFont by S. Christian Collins.
+
+The download contains no HotA data file and no game exe; the installer builds what it needs from your own copy.
