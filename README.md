@@ -4,7 +4,9 @@
 
 An unofficial fan mod that adds a 13th town to Heroes of Might and Magic III: Horn of the Abyss. The town is **Gród**, a Slavic town in the swamp, with its own creatures, heroes, buildings, spells, artifacts and music.
 
-This is a **beta** (version 0.29). Expect bugs, and please report them on [Discord](https://discord.gg/v3eUazBkd).
+**Website with download and help: https://alexpietrow.github.io/Rise-of-the-Forgotten/**
+
+This is a **beta** (version 0.30). Expect bugs, and please report them on [Discord](https://discord.gg/v3eUazBkd).
 
 ## What you need
 
@@ -16,7 +18,7 @@ Other versions and languages do not work yet. The installer checks this and tell
 
 ## Install
 
-1. Download `RotF_0.29_installer.exe` and start it. Windows may warn about an unknown publisher, because the installer is not signed. Click **More info**, then **Run anyway**.
+1. Download `RotF_0.30_installer.exe` and start it. Windows may warn about an unknown publisher, because the installer is not signed. Click **More info**, then **Run anyway**.
 2. Check the Heroes 3 folder (the one with `HotA.dll` in it) and click **Install**.
 3. Start `HD_Launcher.exe`, choose **RotF HD.exe** in the list (the straw doll) and press **Play**.
 
