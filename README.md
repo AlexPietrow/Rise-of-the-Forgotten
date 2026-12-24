@@ -58,7 +58,7 @@ Start the installer again and click **Remove RotF**. Horn of the Abyss stays as 
 
 ## Credits
 
-Made by Alex Pietrow. Not made or endorsed by the HotA Crew, the author of HD Mod, or Ubisoft.
+Made by the RotF team. Not made or endorsed by the HotA Crew, the author of HD Mod, or Ubisoft.
 
 Most of the code was written with the help of Claude. The 3D models were made with Meshy, and the art with Gemini and ChatGPT. The town music was composed with Claude and is played with the free GeneralUser GS SoundFont by S. Christian Collins.
 
