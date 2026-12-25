@@ -26,6 +26,16 @@ Your normal Horn of the Abyss is not changed. Choose `h3hota HD.exe` in the laun
 
 **Mac:** run the installer inside the same Wine or Porting Kit app that your Heroes 3 is in.
 
+## VCMI
+
+RotF also comes as a mod for [VCMI](https://vcmi.eu) 1.8.0 or newer (Windows, macOS, Linux, Android, iOS). You need your own Heroes III Complete for it, but not Horn of the Abyss or HD Mod. This version is new and has hardly been played yet.
+
+1. Download [`vcmi/grod.zip`](https://github.com/AlexPietrow/Rise-of-the-Forgotten/raw/main/vcmi/grod.zip). Do not unpack or rename it.
+2. Start the VCMI launcher, click **Import files** and choose `grod.zip`.
+3. Start a new game and choose Gród as your town.
+
+A few artifacts and buildings work differently there, see the [website](https://alexpietrow.github.io/Rise-of-the-Forgotten/#vcmi).
+
 ## Play
 
 Start a new game and choose Gród as your town. On random maps Gród can also be rolled as a random town. Old saved games will not have the new things in them.
@@ -58,7 +68,7 @@ Start the installer again and click **Remove RotF**. Horn of the Abyss stays as 
 
 ## Credits
 
-Made by the RotF team. Not made or endorsed by the HotA Crew, the author of HD Mod, or Ubisoft.
+Made by the RotF team. Not made or endorsed by the HotA Crew, the author of HD Mod, the VCMI team, or Ubisoft.
 
 Most of the code was written with the help of Claude. The 3D models were made with Meshy, and the art with Gemini and ChatGPT. The town music was composed with Claude and is played with the free GeneralUser GS SoundFont by S. Christian Collins.
 
