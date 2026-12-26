@@ -6,7 +6,7 @@ An unofficial fan mod that adds a 13th town to Heroes of Might and Magic III: Ho
 
 **Website with download and help: https://alexpietrow.github.io/Rise-of-the-Forgotten/**
 
-This is a **beta** (version 0.36). Expect bugs, and please report them on [Discord](https://discord.gg/v3eUazBkd).
+This is a **beta** (version 0.37). Expect bugs, and please report them on [Discord](https://discord.gg/v3eUazBkd).
 
 ## What you need
 
@@ -18,7 +18,7 @@ Other versions and languages do not work yet. The installer checks this and tell
 
 ## Install
 
-1. Download `RotF_0.36_installer.exe` and start it. Windows may warn about an unknown publisher, because the installer is not signed. Click **More info**, then **Run anyway**.
+1. Download `RotF_0.37_installer.exe` and start it. Windows may warn about an unknown publisher, because the installer is not signed. Click **More info**, then **Run anyway**.
 2. Check the Heroes 3 folder (the one with `HotA.dll` in it) and click **Install**.
 3. Start `HD_Launcher.exe`, choose **RotF HD.exe** in the list (the straw doll) and press **Play**.
 
