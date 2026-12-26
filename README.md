@@ -6,19 +6,19 @@ An unofficial fan mod that adds a 13th town to Heroes of Might and Magic III: Ho
 
 **Website with download and help: https://alexpietrow.github.io/Rise-of-the-Forgotten/**
 
-This is a **beta** (version 0.35). Expect bugs, and please report them on [Discord](https://discord.gg/v3eUazBkd).
+This is a **beta** (version 0.36). Expect bugs, and please report them on [Discord](https://discord.gg/v3eUazBkd).
 
 ## What you need
 
 - Heroes of Might and Magic III Complete
-- [Horn of the Abyss](https://h3hota.com/en/download) **1.8.1, English**
+- [Horn of the Abyss](https://h3hota.com/en/download) **1.8.1, English or Russian** (RotF comes in the same language)
 - The current HD Mod (HD+), with its launcher started at least once
 
 Other versions and languages do not work yet. The installer checks this and tells you what is wrong.
 
 ## Install
 
-1. Download `RotF_0.35_installer.exe` and start it. Windows may warn about an unknown publisher, because the installer is not signed. Click **More info**, then **Run anyway**.
+1. Download `RotF_0.36_installer.exe` and start it. Windows may warn about an unknown publisher, because the installer is not signed. Click **More info**, then **Run anyway**.
 2. Check the Heroes 3 folder (the one with `HotA.dll` in it) and click **Install**.
 3. Start `HD_Launcher.exe`, choose **RotF HD.exe** in the list (the straw doll) and press **Play**.
 
@@ -28,7 +28,7 @@ Your normal Horn of the Abyss is not changed. Choose `h3hota HD.exe` in the laun
 
 ## VCMI
 
-RotF also comes as a mod for [VCMI](https://vcmi.eu) 1.8.0 or newer (Windows, macOS, Linux, Android, iOS). You need your own Heroes III Complete for it, but not Horn of the Abyss or HD Mod. This version is new and has hardly been played yet.
+RotF also comes as a mod for [VCMI](https://vcmi.eu) 1.8.0 or newer (Windows, macOS, Linux, Android, iOS). You need your own Heroes III Complete for it, but not Horn of the Abyss or HD Mod. It is in English, Polish and Russian, and follows the language you choose in the VCMI launcher. This version is new and has hardly been played yet.
 
 1. Download [`vcmi/grod.zip`](https://github.com/AlexPietrow/Rise-of-the-Forgotten/raw/main/vcmi/grod.zip). Do not unpack or rename it.
 2. Start the VCMI launcher, click **Import files** and choose `grod.zip`.
