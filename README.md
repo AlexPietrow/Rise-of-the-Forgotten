@@ -6,7 +6,7 @@ An unofficial fan mod that adds a 13th town to Heroes of Might and Magic III: Ho
 
 **Website with download and help: https://alexpietrow.github.io/Rise-of-the-Forgotten/**
 
-This is a **beta** (version 0.39). Expect bugs, and please report them on [Discord](https://discord.gg/v3eUazBkd).
+This is a **beta** (version 0.40). Expect bugs, and please report them on [Discord](https://discord.gg/v3eUazBkd).
 
 ## What you need
 
@@ -18,7 +18,7 @@ Other versions and languages do not work yet. The installer checks this and tell
 
 ## Install
 
-1. Download `RotF_0.39_installer.exe` and start it. Windows may warn about an unknown publisher, because the installer is not signed. Click **More info**, then **Run anyway**.
+1. Download `RotF_0.40_installer.exe` and start it. Windows may warn about an unknown publisher, because the installer is not signed. Click **More info**, then **Run anyway**.
 2. Check the Heroes 3 folder (the one with `HotA.dll` in it) and click **Install**.
 3. Start `HD_Launcher.exe`, choose **RotF HD.exe** in the list (the straw doll) and press **Play**.
 
@@ -54,7 +54,8 @@ Some things to try:
 
 - **Marzanna's Pyre** (in the town and on the map) gives your hero more movement for the rest of the week. It also sells the Marzanna Doll for 1000 gold. She stands in the Ammo Cart's place and slows all enemies by 1.
 - **Bald Mountain** and the **Drowned Mill** are creature banks near Gród towns, where the guards stand in the middle and your army around them.
-- **Ten new artifacts**, for example Raskovnik, which opens the gate in a siege.
+- **The Sacred Grove** stands near Gród towns too. Beat the Leshy and his trees and you get treasure, the Fern Flower, and a Leshy to hire every week. This one is not in the VCMI version yet.
+- **Eleven new artifacts**, for example Raskovnik, which opens the gate in a siege, and the Fern Flower, which doubles what its hero finds on the map but withers if he goes home.
 
 ## Remove
 
