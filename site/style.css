@@ -142,7 +142,7 @@ details p{padding-left:1.2rem}
 .pow{border-top:2px solid var(--ink);padding:.9rem 1.1rem .8rem}
 .pow li{margin:0 0 .5rem;line-height:1.4}
 .pow b{display:block;color:var(--red);font-size:1.12rem;line-height:1.2}
-.mobs .pair a{color:inherit;text-decoration:none}.mobs .pair a:hover{color:var(--red)}.mobs .pair a:hover img{outline:2px solid var(--red)}
+.mobs .neutral .pair{flex-wrap:wrap;align-content:flex-start;width:calc(184px + .5rem)}.mobs .pair a{color:inherit;text-decoration:none}.mobs .pair a:hover{color:var(--red)}.mobs .pair a:hover img{outline:2px solid var(--red)}
 .more{margin:1.2rem 0 0;font-size:1.15rem}
 @media(max-width:62rem){.strip a{font-size:.9rem}.strip{grid-template-columns:repeat(6,minmax(0,1fr))}.two{grid-template-columns:1fr}.sheet{padding:1.6rem 1.6rem 2rem;max-width:44rem;margin:0 auto}}
 @media(max-width:40rem){.sheet{padding:1.2rem .9rem 1.6rem}.strip{grid-template-columns:repeat(4,minmax(0,1fr))}.top{grid-template-columns:118px 1fr;gap:.8rem;padding:.9rem .7rem .7rem}.mob h3{padding-inline:.7rem}.mob dl{font-size:1.05rem}.pow{padding-inline:.7rem}.fig{max-width:118px;height:auto}}
